@@ -11,6 +11,7 @@ public class Teacher extends Teacher1{
         this.b=b;
         // this.c=c; c=8 and d=9 take from parent class and if we declare here it will change the value
         // this.d=d;
+//tyr to clone on github
 
     }
     public Teacher(){
